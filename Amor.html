@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amor Vintage</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Georgia", serif;
+        background: #ffeef5; /* Rosa pastel */
+        color: #4b3a2f;
+    }
+
+    .vintage-box {
+        max-width: 700px;
+        margin: 40px auto;
+        background: #fff2f7;
+        padding: 30px;
+        border: 2px solid #f3b7c8;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(255,182,193,0.4);
+    }
+
+    h1, h2, h3 {
+        font-family: "Times New Roman", serif;
+        text-align: center;
+    }
+
+    .hidden { display: none; }
+
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border: 1px solid #f4b6c8;
+        border-radius: 5px;
+        background: #ffe6ef;
+    }
+
+    button {
+        margin-top: 15px;
+        width: 100%;
+        padding: 10px;
+        background: #f4b6c8;
+        color: #4b3a2f;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        box-shadow: 0 3px 6px rgba(255,150,170,0.3);
+    }
+
+    button:hover {
+        background: #e79ab5;
+    }
+
+    .foto {
+        width: 100%;
+        border-radius: 10px;
+        border: 6px solid #f3c7d5;
+        background: #ffe6ef;
+        padding: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 10px rgba(255,150,170,0.3);
+    }
+
+    .nav-buttons {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+
+    .nav-buttons button {
+        width: 48%;
+    }
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login" class="vintage-box">
+    <h1>Bienvenida, mi niña linda</h1>
+    <p>Ingresa el dia que nos hicimos novios.</p>
+
+    <label>Usuario (Día):</label>
+    <input id="user" type="text" placeholder="Ejemplo: 12">
+
+    <label>Contraseña (MesAño):</label>
+    <input id="pass" type="password" placeholder="Ejemplo: 052023">
+
+    <button onclick="validarLogin()">Entrar</button>
+    <!-- Cinnamoroll en la esquina -->
+<img src="img/cinnamorroll.jpg" alt="Cinnamoroll" style="
+    position: fixed;
+    bottom:70px;
+    right: 250px;
+    width: 250px;
+    opacity: 0.9;
+">
+</div>
+
+<!-- PÁGINA 1 -->
+<div id="carta" class="vintage-box hidden">
+    <h2>Para mi niña</h2>
+
+    <img src="img/foto1.jpg" class="foto" alt="Foto 1">
+
+    <p>
+        De verdad no existen palabras para demostrar todo el amor que te tengo
+        eres lo mas especial que tengo en mi vida y de verdad no quiero perderte
+        se que no he sido la mejor persona en tu vida pero quiero amarte con
+        todo mi corazon y alma para poder enseñarte que no solamente fueron palabras
+        vacias sino un sentimiento el cual sigue y va aseguir porque cada dia
+        me voy enamorando cada vez de ti y conozco mas cosas de las cuales me voy
+        enamorando cada dia y noche.
+    </p>
+
+    <div class="nav-buttons">
+        <button onclick="goTo('galeria')">Siguiente ➜</button>
+    </div>
+</div>
+
+<!-- GALERÍA -->
+<div id="galeria" class="vintage-box hidden">
+    <h2>Dias que quisiera recordarte</h2>
+
+    <img src="img/foto1.jpg" class="foto">
+    <p>Muy pocos dias que paso esto, pero no por eso voy a olvidarme de el, la salida a ver la pelicula de 5 noches con alfredo, tal vez no vimos toda la pelicula pero estar todo el dia contigo se me hizo muy feliz.</p>
+
+    <img src="img/foto2.jpg" class="foto">
+    <p>La salida a pedir dulces que resulto fallida donde estuvimos batallando y nos morimos de risa y verguenza junto a tona, parecia golpeado pero no entendian la vibra, donde eramos felices sin saberlo.</p>
+
+    <img src="img/foto3.jpg" class="foto">
+    <p>El dia de tu cumpleaños donde lloraste pero te sentiste una niña muy importante y muy linda porque verte feliz me alegra los dias sin importas que este haciendo y cuando mi mami te mando felicitaciones.</p>
+
+    <img src="img/foto4.jpg" class="foto">
+    <p>Cuando fui a la fiesta de tu mami y estuve hasta muy tarde ahi contigo disfrutando el momento, riendonos de cualquier cosa aunque nos volteaban a ver todos raro incluso tus primos, tu mami veia lo felices que estabamos y que no querias que me fuera.</p>
+
+    <img src="img/foto5.jpg" class="foto">
+    <p> Y este… mi favorito, porque estás tú, porque fue cuando me ponia a jugar futbol en la escuela y ya te empezaba a encargar mis cosas y tu te tomabas fotos y hay una con Omar, donde empezabamos a sentir cosas por el otro y sabiamos que habia una 1
+    chispa.</p>
+
+    
+
+
+    <p> Se que hemos tenido buenas y malas situaciones pero no quiero que esto nos impida ser felices porque quiero que seas tu y tal vez mis acciones o como soy no han sido las mejores pero creeme que quiero hacerlo y demostrarte que haria cualquier cosa por ti </p>
+
+    <div class="nav-buttons">
+        <button onclick="goTo('carta')">⟵ Atrás</button>
+        <button onclick="goTo('galeria2')">Siguiente ➜</button>
+    </div>
+</div>
+<!-- galeria 2 -->
+<div id="galeria2" class="vintage-box hidden">
+    <h2> Mas dias que quisiera enseñarte </h2>
+    <img src="img/foto6.jpg" class="foto">
+    <p> fue el dia de hoy que estoy modificando la carta pero te tomaste esa foto donde te ves tan feliz y muy linda con esas flores, para mi sigues siendo la mujer mas bella y que te tengan envidia que te llevo flores en la escuela sin pena alguna porque mi amor hacia ti es mas que la pena, porque pena robar
+    </p>
+    <img src="img/foto7.jpg" class="foto">
+    <p> Cuando fuiste a una boda de unos amigos de tu papa y me enseñaste que ibas a comer pastel donde te ves muy feliz y aunque estuvieras llena seguias comiendo porque te gusta a ti demasiado comer y me gusta a mi verte comer porque te ves demasiado linda sonriendo, te regalaron mas pastel y tu te veias demasiado linda como todos los dias
+    </p>
+    <img src="img/foto8.jpg" class="foto">
+    <p> El dia de tu cumpleaños aunque no te di lo mejor que deberia hice el intento, donde no fue lo mismo que el año pasado pero aun asi no quise dejarte sin nada, un regalo que querias pero yo quise darte aunque ya tenias una, te veias preciosa aunque ese dia no me querias ni ver y te pedi perdon por estupideces mias
+    </p>
+    <img src="img/foto9.jpg" class="foto">
+    <p> Cuando te regale una de mis playeras que mas ocupaba y te veias increible, te veias muy hermosa mi niña linda, y decias que era tuya y ya no me la ibas a devolver, se la enseñaste a tu mami y a tupapa que te la vio y me daba pena
+    </p>
+    <img src="img/foto10.jpg" class="foto">
+    <p> Una de las primeras fotos que me mandabas y te veias muy feliz, te tapabas la cara porque te daba pena que algo no me gustara de ti cuando queria ver totalmente tu carita porque me enamoraba mas y lo sigo haciendo cada dia mi amor lindo, no se bien el contexto de la foto donde la tomaste pero fue de las primeras que me mandaste jijiji
+    </p>
+
+
+    <div class="nav-buttons">
+        <button onclick="goTo('galeria1')">⟵ Atrás</button>
+        <button onclick="goTo('proximamente')">Siguiente ➜ </button>
+    </div>
+</div>
+<div id="proximamente" class="vintage-box hidden">
+    <h3> Proximamente... </h3>
+    <p style="text-align: center; font-size: 18px; margin-top: 20px;">
+        Mas recuerdos van a llegar y no solamente en salidas sino en lugares donde siempre estamos, cada risa, cada abrazo, cada lagrima es un recuerdo, tal vez no nos tomamos muchas fotos pero cada que lo hagamos va a ser un recuerdo entre tu y yo y sera retratatado en esta carta </p>
+        <div style="text-align: center; margin-top: 30px;">
+            <img src="img/reloj.gif" alt="proximamente" class="foto">
+        </div>
+        <div class="nav-buttons">
+            <button onclick="goTo('galeria2')">⟵ Atrás</button>
+            <button onclick="goTo('final')">Siguiente ➜</button>
+        </div>
+</div>
+
+
+<div id="final" class="vintage-box hidden">
+    <h2>Una última cosita, mi niña linda…</h2>
+
+    <p style="font-size: 20px; text-align: center; margin-top: 20px;">
+        Antes de que cierres este intento de carta…  
+        Quería hacerte esta pregunta desde hace tiempo pero no encontraba la forma de decirtelo…
+        <br><br>
+        <strong style="font-size: 25px; color: #b84c74;">
+            ¿Me permitirias ser tu novio de nuevo mi niña linda? 
+        </strong>
+    </p>
+
+    <div class="botones-finales">
+    <button class="boton-final" onclick="alert('No se guarda la respuesta asi que, seguire enamorandote cada dia mi amor')">Sipo mendigo negro color rata</button>
+    <button class="boton-final" onclick="alert('Está bien mi niña, lo haremos con calma')">Lo quiero pensar</button>
+    <button class="boton-final" onclick="alert('Bueno... voy a seguir esfozandome para enamorarte de nuevo cada dia')">No</button>
+</div>
+
+
+    <div class="nav-buttons">
+        <button onclick="goTo('galeria')">⟵ Atrás</button>
+    </div>
+</div>
+
+
+<!-- Botón de música -->
+<button id="musicaBtn" onclick="toggleMusic()" style="
+    position: fixed;
+    bottom: 40px;
+    right: 20px;
+    background: #f4b6c8;
+    color: #4b3a2f;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(255,150,170,0.3);
+    cursor: pointer;
+">
+    🎵 Música
+</button>
+
+<!-- Música oculta -->
+<audio id="musicaFondo" src="img/musica.mp3" loop></audio>
+
+<script>
+function validarLogin() {
+    const u = document.getElementById('user').value.trim();
+    const p = document.getElementById('pass').value.trim();
+
+    const userReal = "28";
+    const passReal = "032024";
+
+    if (u === userReal && p === passReal) {
+        goTo('carta');
+    } else {
+        alert("¿Segura? o soy el otro jijiji.");
+    }
+}
+
+function goTo(section) {
+
+    if (section === 'final') {
+        alert ("Aun no puedes ver esto mi niña");
+        return;
+    }
+    document.getElementById('login').classList.add('hidden');
+    document.getElementById('carta').classList.add('hidden');
+    document.getElementById('galeria').classList.add('hidden');
+    document.getElementById('galeria2').classList.add('hidden');
+    document.getElementById('proximamente').classList.add('hidden');
+    document.getElementById('final').classList.add('hidden');
+
+
+    document.getElementById(section).classList.remove('hidden');
+}
+
+let musica = document.getElementById("musicaFondo");
+let btn = document.getElementById("musicaBtn");
+let reproduciendo = false;
+
+function toggleMusic() {
+    if (reproduciendo) {
+        musica.pause();
+        reproduciendo = false;
+        btn.innerHTML = "🎵 Música";
+    } else {
+        musica.play();
+        reproduciendo = true;
+        btn.innerHTML = "⏸️ Pausar";
+    }
+}
+</script>
+
+</body>
+</html>
